@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Sync</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>✨ Birthday Calendar Sync ✨</h1>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label class="upload-box">
+            <input type="file" name="file" required>
+            <span>Select Excel File</span>
+        </label>
+
+        <button type="submit">Upload & Sync</button>
+    </form>
+
+    <p class="note">Format: name | date (YYYY-MM-DD)</p>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
